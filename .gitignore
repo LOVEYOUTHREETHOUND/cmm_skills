@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+
+# OS noise
+.DS_Store
+.DS_Store?
+._.*
+.Spotlight-V100
+.Trashes
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local personal config (should never be committed)
+user-prefs.json
+*-local.json
+.local/
+
+# Generated outputs
+reports/
+*.log
+
+# Comate/Claude per-user state
+*.tmp-session.json
