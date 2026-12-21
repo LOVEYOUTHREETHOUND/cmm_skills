@@ -2,13 +2,14 @@
 
 个人提效工具集（Comate / Claude Code skills）。
 
-每个子目录是一个独立 skill，可单独 symlink 到 `~/.comate/skills/` 或 `~/.claude/skills/` 启用。
+每个子目录是一个独立 skill，可单独 symlink 到 `~/.comate/skills/`、`~/.claude/skills/` 或 `~/.trae-cn/skills/` 启用。
 
 ## Skills
 
 | Skill | 简介 | 状态 |
 |-------|------|------|
 | [daily-report](./daily-report/) | 每日日报自动生成：聚合本地多源工作活动（AI 会话、Git commit、Shell 历史、文件改动、浏览器历史），按项目归类输出「今日工作 + 调研主题 + 明日计划」 | 可用 |
+| [human-doc-writing](./human-doc-writing/) | 文档写作规范：约束标题层级、标点、句式、语气与结构，减少 AI 味、黑话和空泛表达，适用于说明文档、汇报材料、总结、公告、方案文档 | 可用 |
 
 ## 通用安装方式
 
